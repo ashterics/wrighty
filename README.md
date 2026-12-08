@@ -4,9 +4,6 @@
 
 Wrighty is a desktop app for testing websites and web apps. Use your app the way a customer would, and Wrighty turns each click into a test step. You don't have to write any code.
 
-> [!NOTE]
-> **Wrighty isn't out yet.** The first version will appear under [Releases](../../releases). To hear when it does, choose **Watch > Custom > Releases** at the top of this page.
-
 <img src="./screenshot.png" alt="A Wrighty test shown as a flowchart. Each step has a green seal, and the selected step's settings are on the right." width="100%">
 
 ## What you can do
